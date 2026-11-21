@@ -1,13 +1,13 @@
 Added
-• Capture makes a Checklist or Shopping List, or adds to a Note.
-• A spoken shopping list becomes Lines of a Shopping List.
-• Attach any file to a Note; a PDF opens full screen.
-• Snooze and Not today in more places.
-• Select several Notes and act on them at once.
-• Text size makes text larger.
-• Ask your desktop about your Notes; switch it on in Settings.
+• Heads-ups before a Routine or Reminder is due.
+• Quiet today in the Agenda: nothing rings today.
+• Linked from lists the Notes that link to a Note.
+• Import takes AsciiDoc, Org, reStructuredText and HTML.
+• Code is coloured by its language.
+• Tips explain each screen once.
 Changed
-• Deleting no longer asks; Undo brings it back.
-• A tap on an Occurrence opens its Note.
+• The quick note: text, Nudge buttons and More.
+• One Remind me… for a Routine or a Reminder.
+• Quiet Hours are silent unless Escalation is on.
 Fixed
-• A tapped box ticks at once.
+• The screen stays on while a voice recording runs.

@@ -1,13 +1,11 @@
-Neu
-• Vorwarnungen vor einer Routine oder Erinnerung.
-• Heute ruhig in der Agenda: Nichts klingelt.
-• „Verlinkt von“ nennt Notizen, die auf eine Notiz zeigen.
-• Import nimmt AsciiDoc, Org, reStructuredText, HTML.
-• Code wird nach Sprache eingefärbt.
-• Tipps erklären jede Seite einmal.
 Geändert
-• Schnellnotiz: Text, Stupser-Knöpfe und Mehr.
-• „Erinnere mich …“ für Routine oder Erinnerung.
-• Ruhezeit ist still, außer bei Eskalation.
+• Schneller mit vielen Notizen.
+• Suchergebnisse folgen, sobald du aufhörst zu tippen.
+• Text aus Fotos und Aufnahmen bremst die App nicht mehr.
+• Papierkorb und Keep-Import im geteilten Bereich schneller.
+• Die App öffnet schneller.
 Behoben
-• Der Bildschirm bleibt während einer Sprachaufnahme an.
+• Ein Import läuft neben der App und zählt seine Notizen.
+• Ein Bereich im Papierkorb friert die App nicht mehr ein.
+• „Mehr“ in der Schnellnotiz stürzt bei einem Tipp nicht mehr ab.
+• Ein Neustart nach einem Absturz stürzt nicht erneut ab.

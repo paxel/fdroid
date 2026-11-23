@@ -1,13 +1,11 @@
-Added
-• Heads-ups before a Routine or Reminder is due.
-• Quiet today in the Agenda: nothing rings today.
-• Linked from lists the Notes that link to a Note.
-• Import takes AsciiDoc, Org, reStructuredText and HTML.
-• Code is coloured by its language.
-• Tips explain each screen once.
 Changed
-• The quick note: text, Nudge buttons and More.
-• One Remind me… for a Routine or a Reminder.
-• Quiet Hours are silent unless Escalation is on.
+• The app answers faster when you keep many Notes.
+• Search results follow once you stop typing.
+• Text read from photos and recordings no longer slows the app.
+• The trash and Google Keep imports are faster in a shared Area.
+• The app opens faster.
 Fixed
-• The screen stays on while a voice recording runs.
+• An Import runs beside the app and counts its Notes.
+• Moving an Area to the trash no longer freezes the app.
+• More on the quick note no longer crashes while a tip shows.
+• Restarting after a crash no longer crashes again.

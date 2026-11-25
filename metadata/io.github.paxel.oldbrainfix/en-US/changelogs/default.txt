@@ -1,11 +1,20 @@
+Added
+• Find in a Note.
+• Search shows the places.
+• Undo and Redo in the editor.
+• Tables: sort, select, move.
+• A custom Heads-up length.
+• Recordings end after a pause.
+• A Running page.
+• Empty the trash now.
+• A green "!" on button taps.
 Changed
-• The app answers faster when you keep many Notes.
-• Search results follow once you stop typing.
-• Text read from photos and recordings no longer slows the app.
-• The trash and Google Keep imports are faster in a shared Area.
-• The app opens faster.
+• Search ignores accents.
+• Quick notes keep Transcripts.
+• Note buttons in four groups.
+• Backups keep settings.
+• Reminders open the Agenda.
+• Areas open the editor.
 Fixed
-• An Import runs beside the app and counts its Notes.
-• Moving an Area to the trash no longer freezes the app.
-• More on the quick note no longer crashes while a tip shows.
-• Restarting after a crash no longer crashes again.
+• Search bars cut off nothing.
+• Packs with a picture open.

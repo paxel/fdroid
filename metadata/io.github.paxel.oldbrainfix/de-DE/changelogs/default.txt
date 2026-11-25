@@ -1,11 +1,20 @@
+Neu
+• In der Notiz suchen.
+• Suche zeigt Fundstellen.
+• Rückgängig und Wiederholen.
+• Tabellen sortieren.
+• Eigene Vorwarnzeiten.
+• Aufnahmen enden nach Pausen.
+• Seite „Im Hintergrund“.
+• Papierkorb jetzt leeren.
+• Grünes „!“ beim Tippen.
 Geändert
-• Schneller mit vielen Notizen.
-• Suchergebnisse folgen, sobald du aufhörst zu tippen.
-• Text aus Fotos und Aufnahmen bremst die App nicht mehr.
-• Papierkorb und Keep-Import im geteilten Bereich schneller.
-• Die App öffnet schneller.
+• Suche übergeht Akzente.
+• Schnellnotiz mit Transkript.
+• Knöpfe in vier Gruppen.
+• Sicherungen mit Einstellungen.
+• Erinnerung öffnet Agenda.
+• Bereiche öffnen den Editor.
 Behoben
-• Ein Import läuft neben der App und zählt seine Notizen.
-• Ein Bereich im Papierkorb friert die App nicht mehr ein.
-• „Mehr“ in der Schnellnotiz stürzt bei einem Tipp nicht mehr ab.
-• Ein Neustart nach einem Absturz stürzt nicht erneut ab.
+• Suchleisten verdecken nichts.
+• Pakete mit Profilbild öffnen.

@@ -1,10 +1,4 @@
-Added
-• AXT files: Notes and reminders to and from other apps.
-• Tablets and iPads show a sidebar beside the list.
-• The iPad is a device of its own.
-• Return on a line with a box starts the next line with a box.
-• Topics get an icon; more icons and colours.
-• A bar on top stops a playing recording from any screen.
-Changed
-• A Tally sets its number of sets, shown by its targets.
-• A Session's picks show only the Tally's name.
+Fixed
+• Lists open without a long pause after an edit or a sync.
+• Areas, search and the Note editor open faster.
+• The first sync after pairing no longer makes the app stop answering.

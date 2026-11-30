@@ -1,10 +1,4 @@
-Neu
-• AXT-Dateien: Notizen und Erinnerungen von und zu anderen Apps.
-• Tablets und iPads zeigen eine Seitenleiste neben der Liste.
-• Das iPad ist ein eigenes Gerät.
-• Eingabe nach einem Kästchen setzt eins in die nächste Zeile.
-• Jedes Thema bekommt ein Symbol; mehr Symbole und Farben.
-• Eine Leiste oben hält eine laufende Aufnahme überall an.
-Geändert
-• Eine Strichliste legt ihre Sätze fest, gezeigt bei ihren Zielen.
-• Die Auswahl einer Einheit zeigt nur den Namen der Strichliste.
+Behoben
+• Listen öffnen sich nach einer Änderung oder Synchronisierung ohne lange Pause.
+• Bereiche, die Suche und der Notiz-Editor öffnen sich schneller.
+• Die erste Synchronisierung nach dem Koppeln lässt die App nicht mehr hängen.

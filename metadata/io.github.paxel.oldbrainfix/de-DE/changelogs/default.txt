@@ -1,4 +1,9 @@
+Neu
+• Monatskalender: Tage mit Geplantem sind markiert; ein Tag zeigt seine Liste.
+Geändert
+• Eine Sicherung in einen Ordner stellt auch Sperren, Ordner und gekoppelte Geräte wieder her.
+• Agenda-Leiste: Im Hintergrund und Heute ruhig als Symbole, ohne ⋮.
 Behoben
-• Listen öffnen sich nach einer Änderung oder Synchronisierung ohne lange Pause.
-• Bereiche, die Suche und der Notiz-Editor öffnen sich schneller.
-• Die erste Synchronisierung nach dem Koppeln lässt die App nicht mehr hängen.
+• Listen und Seiten öffnen sich nach Änderung oder Synchronisierung ohne Pause.
+• Bereiche, Suche und Notiz-Editor öffnen schneller.
+• Die erste Synchronisierung nach dem Koppeln hängt nicht mehr und versucht es nach Abbruch erneut.

@@ -1,4 +1,9 @@
+Added
+• Month calendar: days with something planned are marked; a day shows its list.
+Changed
+• A folder Backup also restores the locks, folders and paired Devices.
+• The Agenda bar shows Running and Quiet today as icons, without ⋮.
 Fixed
-• Lists open without a long pause after an edit or a sync.
+• Lists and pages open without a pause after an edit or a sync.
 • Areas, search and the Note editor open faster.
-• The first sync after pairing no longer makes the app stop answering.
+• The first sync after pairing no longer stalls the app, and tries again if it breaks off.

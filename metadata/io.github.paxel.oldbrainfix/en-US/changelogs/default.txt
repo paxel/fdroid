@@ -1,9 +1,9 @@
 Added
-• Month calendar: days with something planned are marked; a day shows its list.
+• Logins: passwords, one-time codes, and an import from other password apps.
+• On Android: Autofill, and passkeys in the browser from Android 14.
+• Legacy Contacts open your sealed Backups with their Legacy Sheet.
+• Grooming, Favourites, Select all and covered text.
+• Text: underline, colours, sizes, highlights, photos, rings and arrows.
 Changed
-• A folder Backup also restores the locks, folders and paired Devices.
-• The Agenda bar shows Running and Quiet today as icons, without ⋮.
-Fixed
-• Lists and pages open without a pause after an edit or a sync.
-• Areas, search and the Note editor open faster.
-• The first sync after pairing no longer stalls the app, and tries again if it breaks off.
+• Ask asks the provider you enter, straight from the phone.
+• One picker for a line's kind; lists work as in usual editors.

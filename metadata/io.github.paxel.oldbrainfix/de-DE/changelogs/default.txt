@@ -1,9 +1,9 @@
 Neu
-• Monatskalender: Tage mit Geplantem sind markiert; ein Tag zeigt seine Liste.
+• Zugänge: Passwörter, Einmalcodes und Import aus anderen Passwort-Apps.
+• Unter Android: Autofill und Passkeys im Browser ab Android 14.
+• Nachlasskontakte öffnen deine Sicherungen mit ihrem Nachlassblatt.
+• Aufräumen, Favoriten, Alle auswählen und verdeckter Text.
+• Text: Unterstreichen, Farben, Größen, Hervorhebung, Fotos, Einkreisen und Pfeile.
 Geändert
-• Eine Sicherung in einen Ordner stellt auch Sperren, Ordner und gekoppelte Geräte wieder her.
-• Agenda-Leiste: Im Hintergrund und Heute ruhig als Symbole, ohne ⋮.
-Behoben
-• Listen und Seiten öffnen sich nach Änderung oder Synchronisierung ohne Pause.
-• Bereiche, Suche und Notiz-Editor öffnen schneller.
-• Die erste Synchronisierung nach dem Koppeln hängt nicht mehr und versucht es nach Abbruch erneut.
+• Fragen geht vom Telefon direkt an deinen Anbieter.
+• Eine Auswahl für die Art einer Zeile; Listen wie in Editoren üblich.

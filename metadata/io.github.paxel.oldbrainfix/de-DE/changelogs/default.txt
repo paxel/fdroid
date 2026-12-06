@@ -1,9 +1,10 @@
 Neu
-• Zugänge: Passwörter, Einmalcodes und Import aus anderen Passwort-Apps.
-• Unter Android: Autofill und Passkeys im Browser ab Android 14.
-• Nachlasskontakte öffnen deine Sicherungen mit ihrem Nachlassblatt.
+• Zugänge: Passwörter, Einmalcodes, Import aus Passwort-Apps.
+• Android: Autofill, Passkeys im Browser ab Android 14.
+• Nachlasskontakte öffnen Sicherungen per Nachlassblatt.
 • Aufräumen, Favoriten, Alle auswählen und verdeckter Text.
-• Text: Unterstreichen, Farben, Größen, Hervorhebung, Fotos, Einkreisen und Pfeile.
+• Text: Unterstreichen, Farben, Größen, Hervorhebung, Fotos, Einkreisen, Pfeile.
+• Fragen behält Antworten bis Neu beginnen, zeigt Frühere Fragen.
 Geändert
-• Fragen geht vom Telefon direkt an deinen Anbieter.
-• Eine Auswahl für die Art einer Zeile; Listen wie in Editoren üblich.
+• Fragen geht direkt an deinen Anbieter.
+• Vergebene Namen für Bereich oder Thema werden abgelehnt.

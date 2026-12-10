@@ -1,10 +1,13 @@
 Added
-• Logins: passwords, one-time codes, import from password apps.
-• Android: Autofill, and passkeys in the browser from Android 14.
-• Legacy Contacts open your sealed Backups with their Legacy Sheet.
-• Grooming, Favourites, Select all and covered text.
-• Text: underline, colours, sizes, highlights, photos, rings and arrows.
-• Ask keeps its answers until Start over and lists Earlier questions.
+• People: birthdays, contacts, vCards.
+• Accounts: transactions, categories, bank statements.
+• Relate to…, a Note's parts as one document, Split to own Note.
+• Long Notes read in pages.
+• Pasted and imported text keeps its format.
+• Ask: a model per question, several chats.
+• Android: a Routine's own sound; Save puts passwords into Logins.
+• AXT: any record, apps nearby by QR code.
 Changed
-• Ask goes straight to your provider.
-• A taken Area or Topic name is refused.
+• The editor's buttons fold onto a bar.
+Fixed
+• Notifications on this phone lets it stay silent.

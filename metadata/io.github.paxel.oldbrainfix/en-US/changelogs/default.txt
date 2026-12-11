@@ -1,13 +1,13 @@
 Added
 • People: birthdays, contacts, vCards.
-• Accounts: transactions, categories, bank statements.
+• Accounts: transactions, categories, statements.
 • Relate to…, a Note's parts as one document, Split to own Note.
-• Long Notes read in pages.
 • Pasted and imported text keeps its format.
 • Ask: a model per question, several chats.
 • Android: a Routine's own sound; Save puts passwords into Logins.
-• AXT: any record, apps nearby by QR code.
 Changed
 • The editor's buttons fold onto a bar.
+• Grooming looks only for the kinds you tick.
 Fixed
-• Notifications on this phone lets it stay silent.
+• Contacts come in once, into People.
+• An Area that locks again covers its page.

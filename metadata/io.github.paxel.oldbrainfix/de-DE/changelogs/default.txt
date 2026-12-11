@@ -1,13 +1,13 @@
 Neu
 • Personen: Geburtstage, Kontakte, vCards.
-• Konten: Buchungen, Kategorien, Kontoauszüge.
+• Konten: Buchungen, Kategorien, Auszüge.
 • Beziehung zu …, Teile als Dokument, In eigene Notiz auslagern.
-• Lange Notizen in Seiten.
-• Eingefügter, importierter Text behält sein Format.
+• Eingefügter und importierter Text behält Format.
 • Fragen: Modell pro Frage, mehrere Unterhaltungen.
 • Android: Ton je Routine; Speichern legt Passwörter in Zugänge.
-• AXT: jeder Eintrag, Apps in der Nähe.
 Geändert
 • Editorknöpfe in einer Leiste.
+• Aufräumen sucht nur angehakte Arten.
 Behoben
-• Benachrichtigungen auf diesem Handy: still bleiben.
+• Kontakte kommen einmal in Personen.
+• Sperrt ein Bereich wieder, deckt er die Seite zu.

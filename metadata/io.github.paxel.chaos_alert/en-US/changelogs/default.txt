@@ -1,4 +1,3 @@
-• "Show the word" on the main screen once you are in bed, so the word comes when you are ready to sleep.
-• "I'm up" on the main screen after the early quiz: it ends the night and turns off the rest of that morning's wake-up alarms.
-• The timeline tells time in bed apart from supposed sleep: the time lying awake at either end is drawn in a dimmer colour, and a new line shows the average asleep.
+• German (simple and hard), Latin and French word lists; the "Words" setting selects any number of lists, each night's word comes from a random one of them, and the bedtime screen names its language ([chaos-1001](https://github.com/paxel/chaos-alert/issues/21)).
+• The typing quiz takes a plain letter for an accented one: "e" for "é", "a" or "ae" for "ä", "ss" for "ß" ([chaos-1001](https://github.com/paxel/chaos-alert/issues/21)).
 All changes: https://github.com/paxel/chaos-alert/blob/HEAD/CHANGELOG.md

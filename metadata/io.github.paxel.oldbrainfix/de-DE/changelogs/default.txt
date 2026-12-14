@@ -1,13 +1,15 @@
 Neu
-• Personen: Geburtstage, Kontakte, vCards.
-• Konten: Buchungen, Kategorien, Auszüge.
-• Beziehung zu …, Teile als Dokument, In eigene Notiz auslagern.
-• Eingefügter und importierter Text behält Format.
-• Fragen: Modell pro Frage, mehrere Unterhaltungen.
-• Android: Ton je Routine; Speichern legt Passwörter in Zugänge.
+• Startseite: Erfassen, Favoriten, Orte mit Zahlen.
+• Seiten Personen und Finanzen.
+• Zugang anlegen… aus Zeilen einer Notiz.
+• Zwei Personen vereinen.
+• Fragen darf Notizen ändern; du prüfst sie.
+• Suche nach Art: „art:zugang bank“.
+• Geräte zeigen Erreichbarkeit und letzten Abgleich.
 Geändert
-• Editorknöpfe in einer Leiste.
-• Aufräumen sucht nur angehakte Arten.
+• Editorgruppen sind Reiter.
+• Einstellungen in Gruppen.
+• AXT-Einträge werden Teile einer Notiz.
+• Tippen auf den Einmalcode kopiert ihn.
 Behoben
-• Kontakte kommen einmal in Personen.
-• Sperrt ein Bereich wieder, deckt er die Seite zu.
+• Detailansicht eines Zugangs zeigt den Einmalcode.

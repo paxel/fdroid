@@ -1,15 +1,13 @@
 Added
-• A Dashboard: Quick capture, Favourites, places with counts.
-• People and Finances pages.
-• Make a Login… from a Note's lines.
-• Join two Persons.
-• Ask may change Notes, each for your review.
-• Search by kind, as "kind:login bank".
-• Each paired Device shows its reach and last sync.
+• Agenda days fold; later days start folded.
 Changed
-• The editor's groups are tabs.
-• Settings open on a short page.
-• AXT records become parts of a Note.
-• A tap on a one-time code copies it.
+• The Agenda's "+" is back for Reminders, Routines, Sessions.
+• Quiet today and a back arrow are in the Agenda's bar.
+• The Dashboard's bar shows Old Brain Fix and Profile.
+• Running and Frogs are Dashboard buttons.
+• Titles stand beside the back arrow where they fit.
+• Areas: Rearrange in the bar, no ⋮.
+• All tags… is the first tag chip.
+• An Area lists Topics above Notes.
 Fixed
-• A Login's card shows its one-time code.
+• No empty room under the top bars.

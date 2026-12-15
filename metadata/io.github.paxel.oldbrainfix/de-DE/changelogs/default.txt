@@ -1,15 +1,13 @@
 Neu
-• Startseite: Erfassen, Favoriten, Orte mit Zahlen.
-• Seiten Personen und Finanzen.
-• Zugang anlegen… aus Zeilen einer Notiz.
-• Zwei Personen vereinen.
-• Fragen darf Notizen ändern; du prüfst sie.
-• Suche nach Art: „art:zugang bank“.
-• Geräte zeigen Erreichbarkeit und letzten Abgleich.
+• Agenda-Tage klappen ein, spätere zuerst.
 Geändert
-• Editorgruppen sind Reiter.
-• Einstellungen in Gruppen.
-• AXT-Einträge werden Teile einer Notiz.
-• Tippen auf den Einmalcode kopiert ihn.
+• Das „+“ der Agenda ist zurück: Erinnerung, Routine, Einheit.
+• Heute ruhig und Zurück in der Agenda-Leiste.
+• Leiste der Startseite: Old Brain Fix und Profil.
+• Im Hintergrund und Frösche auf der Startseite.
+• Titel neben dem Pfeil zurück, wo sie passen.
+• Bereiche: Neu anordnen in der Leiste, kein ⋮.
+• Alle #Wörter … ist der erste #Wort-Knopf.
+• Bereiche zeigen Themen über Notizen.
 Behoben
-• Detailansicht eines Zugangs zeigt den Einmalcode.
+• Kein leerer Raum unter den Leisten.

@@ -1,13 +1,13 @@
 Added
 • Agenda days fold; later days start folded.
 Changed
-• The Agenda's "+" is back for Reminders, Routines, Sessions.
-• Quiet today and a back arrow are in the Agenda's bar.
-• The Dashboard's bar shows Old Brain Fix and Profile.
-• Running and Frogs are Dashboard buttons.
+• The Agenda's "+" is back; Quiet today is in its bar.
+• Dashboard: Old Brain Fix, Profile, Running, Frogs.
 • Titles stand beside the back arrow where they fit.
-• Areas: Rearrange in the bar, no ⋮.
+• Areas: Rearrange in the bar; Topics above Notes.
 • All tags… is the first tag chip.
-• An Area lists Topics above Notes.
 Fixed
 • No empty room under the top bars.
+• Compact Login cards show the one-time code.
+• Contacts keep numbers and addresses as stored.
+• Join asks which picture to keep.

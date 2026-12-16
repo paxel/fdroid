@@ -1,13 +1,13 @@
 Neu
 • Agenda-Tage klappen ein, spätere zuerst.
 Geändert
-• Das „+“ der Agenda ist zurück: Erinnerung, Routine, Einheit.
-• Heute ruhig und Zurück in der Agenda-Leiste.
-• Leiste der Startseite: Old Brain Fix und Profil.
-• Im Hintergrund und Frösche auf der Startseite.
+• Agenda: „+“ zurück, Heute ruhig in der Leiste.
+• Startseite: Old Brain Fix, Profil, Im Hintergrund, Frösche.
 • Titel neben dem Pfeil zurück, wo sie passen.
-• Bereiche: Neu anordnen in der Leiste, kein ⋮.
+• Bereiche: Neu anordnen in der Leiste; Themen vor Notizen.
 • Alle #Wörter … ist der erste #Wort-Knopf.
-• Bereiche zeigen Themen über Notizen.
 Behoben
 • Kein leerer Raum unter den Leisten.
+• Kompakte Zugangskarten zeigen den Einmalcode.
+• Kontakte: Nummern und Adressen wie gespeichert.
+• Vereinen fragt, welches Bild bleibt.

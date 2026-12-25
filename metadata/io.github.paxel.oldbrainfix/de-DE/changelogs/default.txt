@@ -1,13 +1,18 @@
 Neu
-• Agenda-Tage klappen ein, spätere zuerst.
+• Weitergeleitete Mails werden Notizen.
+• Ein Widget öffnet Bereich, Thema oder Notiz.
+• Widget „Fragen“; Später bis 8 Std.
+• Routine pausieren.
+• Bankkonten; Zahlungskarten.
+• Erster Tag der Woche.
 Geändert
-• Agenda: „+“ zurück, Heute ruhig in der Leiste.
-• Startseite: Old Brain Fix, Profil, Im Hintergrund, Frösche.
-• Titel neben dem Pfeil zurück, wo sie passen.
-• Bereiche: Neu anordnen in der Leiste; Themen vor Notizen.
-• Alle #Wörter … ist der erste #Wort-Knopf.
+• Suchfilter mit + und -.
+• Einkaufszeilen starten mit Einmal.
+• Notizen in Listen zusammenführen.
+• Fragen ändert mehr.
+• Profile per QR.
+• Abgleich etwa jede Minute.
 Behoben
-• Kein leerer Raum unter den Leisten.
-• Kompakte Zugangskarten zeigen den Einmalcode.
-• Kontakte: Nummern und Adressen wie gespeichert.
-• Vereinen fragt, welches Bild bleibt.
+• Zugangskarten zeigen den Einmalcode.
+• Kontakte behalten Nummern und Adressen.
+• „Noch eine“ ist sofort da.

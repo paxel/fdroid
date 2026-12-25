@@ -1,13 +1,18 @@
 Added
-• Agenda days fold; later days start folded.
+• Forwarded Mails become Notes.
+• A widget opens an Area, Topic or Note.
+• Ask widget; Snooze up to 8 h.
+• Pause a Routine.
+• Bank accounts; payment cards.
+• First day of the week.
 Changed
-• The Agenda's "+" is back; Quiet today is in its bar.
-• Dashboard: Old Brain Fix, Profile, Running, Frogs.
-• Titles stand beside the back arrow where they fit.
-• Areas: Rearrange in the bar; Topics above Notes.
-• All tags… is the first tag chip.
+• Search filters: +kind:, -area:, +tag:.
+• Shopping Lines start as Once.
+• Merge a Note or list into any list.
+• Ask changes more.
+• Profiles by QR.
+• Sync about once a minute.
 Fixed
-• No empty room under the top bars.
-• Compact Login cards show the one-time code.
-• Contacts keep numbers and addresses as stored.
-• Join asks which picture to keep.
+• Login cards show the one-time code.
+• Contacts keep numbers and addresses.
+• Another one is instant.

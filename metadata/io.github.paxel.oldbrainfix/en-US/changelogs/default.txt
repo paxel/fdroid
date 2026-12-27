@@ -1,18 +1,17 @@
 Added
+• Attached files: share, move, make a Note.
+• Import contact and calendar files.
 • Forwarded Mails become Notes.
 • A widget opens an Area, Topic or Note.
 • Ask widget; Snooze up to 8 h.
 • Pause a Routine.
 • Bank accounts; payment cards.
-• First day of the week.
 Changed
+• An eye shows hidden passwords.
+• Big files: Read text now.
 • Search filters: +kind:, -area:, +tag:.
-• Shopping Lines start as Once.
 • Merge a Note or list into any list.
-• Ask changes more.
 • Profiles by QR.
-• Sync about once a minute.
 Fixed
-• Login cards show the one-time code.
-• Contacts keep numbers and addresses.
-• Another one is instant.
+• PDFs zoom with a pinch.
+• Mailbox errors say why.

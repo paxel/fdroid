@@ -1,17 +1,12 @@
 Neu
-• Anhänge: teilen, verschieben, eigene Notiz.
-• Kontakt- und Kalenderdateien importieren.
-• Weitergeleitete Mails werden Notizen.
-• Widget für Bereich, Thema oder Notiz.
-• Widget „Fragen“; Später bis 8 Std.
-• Routine pausieren.
-• Bankkonten; Zahlungskarten.
+• Angehängte Datei an andere App geben.
+• Anhänge in andere Notizen verschieben.
+• Aus einer Kontaktdatei werden Leute in der App, aus einer Einladung Erinnerungen.
 Geändert
-• Ein Auge zeigt verdeckte Passwörter.
-• Große Dateien: Text jetzt lesen.
-• Suchfilter mit + und -.
-• Notizen in Listen zusammenführen.
-• Profile per QR.
+• Passwort beim Tippen anzeigen.
+• Auf Wunsch liest das Handy eine große Datei, dann findet die Suche ihre Wörter.
+• Eine geteilte Notiz nimmt ihre Dateien mit.
+• Die Anleitung „Erste Schritte“ erklärt Namen wie „Bereich“ in einfachen Worten.
 Behoben
-• PDFs zoomen mit zwei Fingern.
-• Postfach-Fehler nennen den Grund.
+• PDFs mit zwei Fingern vergrößern.
+• E-Mail-Fehler nennen den Grund.

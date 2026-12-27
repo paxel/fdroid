@@ -1,17 +1,10 @@
 Added
-• Attached files: share, move, make a Note.
-• Import contact and calendar files.
-• Forwarded Mails become Notes.
-• A widget opens an Area, Topic or Note.
-• Ask widget; Snooze up to 8 h.
-• Pause a Routine.
-• Bank accounts; payment cards.
+• Hand one attached file to another app.
+• Move an attached file to another Note.
 Changed
-• An eye shows hidden passwords.
-• Big files: Read text now.
-• Search filters: +kind:, -area:, +tag:.
-• Merge a Note or list into any list.
-• Profiles by QR.
+• Show a password as you type.
+• A Note you share takes its attached files along.
+• The Getting started guide explains app names in plain words.
 Fixed
-• PDFs zoom with a pinch.
-• Mailbox errors say why.
+• Zoom into a PDF with two fingers.
+• Email errors say what is wrong.

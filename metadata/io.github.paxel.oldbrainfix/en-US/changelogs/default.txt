@@ -1,10 +1,12 @@
 Added
-• Hand one attached file to another app.
-• Move an attached file to another Note.
+• Forgot the app's PIN? If you have set up backups, you can choose a new one.
+• Use any emoji as the symbol of an Area.
+• Large symbols with small text on every button, if you like.
+• Turn a wide table or PDF sideways.
 Changed
-• Show a password as you type.
-• A Note you share takes its attached files along.
-• The Getting started guide explains app names in plain words.
-Fixed
-• Zoom into a PDF with two fingers.
-• Email errors say what is wrong.
+• Accept or reject each change the AI suggests, right under its answer.
+• Compare old and new text side by side.
+• 200 symbols and 36 colours for Areas.
+• Clearer symbols on buttons.
+• The guide uses plain words.
+• PIN asked before your Notes go to a new device.

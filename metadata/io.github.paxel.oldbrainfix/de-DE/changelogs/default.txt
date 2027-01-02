@@ -1,12 +1,12 @@
 Neu
-• Angehängte Datei an andere App geben.
-• Anhänge in andere Notizen verschieben.
-• Aus einer Kontaktdatei werden Leute in der App, aus einer Einladung Erinnerungen.
+• PIN vergessen? Hast du Sicherungen eingerichtet, kannst du eine neue festlegen.
+• Jedes Emoji als Symbol eines Bereichs.
+• Auf Wunsch große Symbole mit kleinem Text.
+• Breite Tabellen und PDFs quer ansehen.
 Geändert
-• Passwort beim Tippen anzeigen.
-• Auf Wunsch liest das Handy eine große Datei, dann findet die Suche ihre Wörter.
-• Eine geteilte Notiz nimmt ihre Dateien mit.
-• Die Anleitung „Erste Schritte“ erklärt Namen wie „Bereich“ in einfachen Worten.
-Behoben
-• PDFs mit zwei Fingern vergrößern.
-• E-Mail-Fehler nennen den Grund.
+• Im KI-Chat Vorschläge für deine Notizen annehmen oder ablehnen.
+• Alten und neuen Text nebeneinander sehen.
+• 200 Symbole und 36 Farben für Bereiche.
+• Klarere Symbole auf Knöpfen.
+• Einfachere Anleitung.
+• Mit PIN fragt die App danach, bevor du ein neues Gerät verbindest.
